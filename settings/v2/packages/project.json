@@ -1,0 +1,39 @@
+{
+  "__version__": "1.0.6",
+  "general": {
+    "designResolution": {
+      "width": 1080,
+      "height": 1920,
+      "fitHeight": true
+    },
+    "highQuality": true
+  },
+  "physics": {
+    "collisionGroups": [
+      {
+        "index": 1,
+        "name": "CAR"
+      },
+      {
+        "index": 2,
+        "name": "ROAT"
+      },
+      {
+        "index": 3,
+        "name": "Trap"
+      }
+    ],
+    "collisionMatrix": {
+      "0": 7,
+      "1": 13,
+      "2": 3,
+      "3": 2
+    }
+  },
+  "layer": [
+    {
+      "name": "RendererTexture",
+      "value": 1
+    }
+  ]
+}

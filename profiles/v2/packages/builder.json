@@ -1,0 +1,601 @@
+{
+  "__version__": "1.3.9",
+  "log": {
+    "level": 4
+  },
+  "common": {
+    "binGroupConfig": {
+      "threshold": 16,
+      "enable": false
+    },
+    "polyfills": {
+      "asyncFunctions": true
+    },
+    "scenes": [
+      {
+        "url": "db://assets/Scene/GameCamNghieng.scene",
+        "uuid": "fd851fae-eb06-46bb-a951-d55c35e2e48f"
+      }
+    ],
+    "nativeCodeBundleMode": "asmjs",
+    "useSplashScreen": false,
+    "buildPath": "project://build",
+    "outputName": "web-mobile",
+    "mainBundleCompressionType": "merge_dep",
+    "platform": "web-mobile",
+    "startScene": "fd851fae-eb06-46bb-a951-d55c35e2e48f",
+    "name": "CarRace_PA_Neon_BGMusic_CamNghieng_EndCard"
+  },
+  "BuildTaskManager": {
+    "taskMap": {
+      "1777371945197": {
+        "type": "build",
+        "id": "1777371945197",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "4-28-2026 17:28:01 build success in 2 min 16 s!",
+        "detailMessage": "[TinyPNG] Found 50 images to compress. Please wait...\r",
+        "options": {
+          "name": "CarRace_PA_Neon_V2",
+          "server": "",
+          "engineModulesConfigKey": "defaultConfig",
+          "platform": "web-mobile",
+          "buildPath": "project://build",
+          "debug": false,
+          "buildMode": "normal",
+          "mangleProperties": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "overwriteProjectSettings": {
+            "includeModules": {
+              "gfx-webgl2": "on",
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting"
+            },
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            }
+          },
+          "nativeCodeBundleMode": "asmjs",
+          "polyfills": {
+            "asyncFunctions": true
+          },
+          "experimentalEraseModules": false,
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "inlineEnum": true,
+          "useBuiltinServer": false,
+          "md5CacheOptions": {
+            "excludes": [],
+            "includes": [],
+            "replaceOnly": [],
+            "handleTemplateMd5Link": true
+          },
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": true,
+          "bundleCommonChunk": false,
+          "packAutoAtlas": true,
+          "startScene": "fd851fae-eb06-46bb-a951-d55c35e2e48f",
+          "outputName": "web-mobile",
+          "taskName": "web-mobile",
+          "scenes": [
+            {
+              "url": "db://assets/Scene/GameCamNghieng.scene",
+              "uuid": "fd851fae-eb06-46bb-a951-d55c35e2e48f"
+            }
+          ],
+          "wasmCompressionMode": false,
+          "binGroupConfig": {
+            "threshold": 16,
+            "enable": false
+          },
+          "packages": {},
+          "__version__": "1.3.9",
+          "logDest": "project://temp/builder/log/web-mobile4-28-2026 17-25.log"
+        },
+        "time": "4-28-2026 17:25:45",
+        "dirty": false
+      },
+      "1777373355578": {
+        "type": "build",
+        "id": "1777373355578",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "4-28-2026 17:49:59 build success in 44 s!",
+        "detailMessage": "[TinyPNG] Found 50 images to compress. Please wait...\r",
+        "options": {
+          "name": "CarRace_PA_Neon_V2",
+          "server": "",
+          "engineModulesConfigKey": "defaultConfig",
+          "platform": "web-mobile",
+          "buildPath": "project://build",
+          "debug": false,
+          "buildMode": "normal",
+          "mangleProperties": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "overwriteProjectSettings": {
+            "includeModules": {
+              "gfx-webgl2": "on",
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting"
+            },
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            }
+          },
+          "nativeCodeBundleMode": "asmjs",
+          "polyfills": {
+            "asyncFunctions": true
+          },
+          "experimentalEraseModules": false,
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "inlineEnum": true,
+          "useBuiltinServer": false,
+          "md5CacheOptions": {
+            "excludes": [],
+            "includes": [],
+            "replaceOnly": [],
+            "handleTemplateMd5Link": true
+          },
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": false,
+          "bundleCommonChunk": false,
+          "packAutoAtlas": true,
+          "startScene": "fd851fae-eb06-46bb-a951-d55c35e2e48f",
+          "outputName": "web-mobile",
+          "taskName": "web-mobile",
+          "scenes": [
+            {
+              "url": "db://assets/Scene/GameCamNghieng.scene",
+              "uuid": "fd851fae-eb06-46bb-a951-d55c35e2e48f"
+            }
+          ],
+          "wasmCompressionMode": false,
+          "binGroupConfig": {
+            "threshold": 16,
+            "enable": false
+          },
+          "packages": {},
+          "__version__": "1.3.9",
+          "logDest": "project://temp/builder/log/web-mobile4-28-2026 17-49.log"
+        },
+        "time": "4-28-2026 17:49:15",
+        "dirty": false
+      },
+      "1777374245525": {
+        "type": "build",
+        "id": "1777374245525",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "4-28-2026 18:04:50 build success in 45 s!",
+        "detailMessage": "[TinyPNG] Found 50 images to compress. Please wait...\r",
+        "options": {
+          "name": "CarRace_PA_Neon_V2",
+          "server": "",
+          "engineModulesConfigKey": "defaultConfig",
+          "platform": "web-mobile",
+          "buildPath": "project://build",
+          "debug": false,
+          "buildMode": "normal",
+          "mangleProperties": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "overwriteProjectSettings": {
+            "includeModules": {
+              "gfx-webgl2": "on",
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting"
+            },
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            }
+          },
+          "nativeCodeBundleMode": "asmjs",
+          "polyfills": {
+            "asyncFunctions": true
+          },
+          "experimentalEraseModules": false,
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "inlineEnum": true,
+          "useBuiltinServer": false,
+          "md5CacheOptions": {
+            "excludes": [],
+            "includes": [],
+            "replaceOnly": [],
+            "handleTemplateMd5Link": true
+          },
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": false,
+          "bundleCommonChunk": false,
+          "packAutoAtlas": true,
+          "startScene": "fd851fae-eb06-46bb-a951-d55c35e2e48f",
+          "outputName": "web-mobile",
+          "taskName": "web-mobile",
+          "scenes": [
+            {
+              "url": "db://assets/Scene/GameCamNghieng.scene",
+              "uuid": "fd851fae-eb06-46bb-a951-d55c35e2e48f"
+            }
+          ],
+          "wasmCompressionMode": false,
+          "binGroupConfig": {
+            "threshold": 16,
+            "enable": false
+          },
+          "packages": {},
+          "__version__": "1.3.9",
+          "logDest": "project://temp/builder/log/web-mobile4-28-2026 18-04.log"
+        },
+        "time": "4-28-2026 18:04:05",
+        "dirty": false
+      },
+      "1777426162905": {
+        "type": "build",
+        "id": "1777426162905",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "4-29-2026 08:30:10 build success in 47 s!",
+        "detailMessage": "build task(web-mobile) in 47489!\r",
+        "options": {
+          "name": "CarRace_PA_Neon_V2",
+          "server": "",
+          "engineModulesConfigKey": "defaultConfig",
+          "platform": "web-mobile",
+          "buildPath": "project://build",
+          "debug": false,
+          "buildMode": "normal",
+          "mangleProperties": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "overwriteProjectSettings": {
+            "includeModules": {
+              "gfx-webgl2": "on",
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting"
+            },
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            }
+          },
+          "nativeCodeBundleMode": "asmjs",
+          "polyfills": {
+            "asyncFunctions": true
+          },
+          "experimentalEraseModules": false,
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "inlineEnum": true,
+          "useBuiltinServer": false,
+          "md5CacheOptions": {
+            "excludes": [],
+            "includes": [],
+            "replaceOnly": [],
+            "handleTemplateMd5Link": true
+          },
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": false,
+          "bundleCommonChunk": false,
+          "packAutoAtlas": true,
+          "startScene": "fd851fae-eb06-46bb-a951-d55c35e2e48f",
+          "outputName": "web-mobile",
+          "taskName": "web-mobile",
+          "scenes": [
+            {
+              "url": "db://assets/Scene/GameCamNghieng.scene",
+              "uuid": "fd851fae-eb06-46bb-a951-d55c35e2e48f"
+            }
+          ],
+          "wasmCompressionMode": false,
+          "binGroupConfig": {
+            "threshold": 16,
+            "enable": false
+          },
+          "packages": {},
+          "__version__": "1.3.9",
+          "logDest": "project://temp/builder/log/web-mobile4-29-2026 08-29.log"
+        },
+        "time": "4-29-2026 08:29:22",
+        "dirty": false
+      },
+      "1777457201797": {
+        "type": "build",
+        "id": "1777457201797",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "4-29-2026 17:07:30 build success in 48 s!",
+        "detailMessage": "[TinyPNG] Found 28 images to compress. Please wait...\r",
+        "options": {
+          "name": "CarRace_PA_Neon_TokyoDrift_CamNghieng_EndCard",
+          "server": "",
+          "engineModulesConfigKey": "defaultConfig",
+          "platform": "web-mobile",
+          "buildPath": "project://build",
+          "debug": false,
+          "buildMode": "normal",
+          "mangleProperties": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "overwriteProjectSettings": {
+            "includeModules": {
+              "gfx-webgl2": "on",
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting"
+            },
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            }
+          },
+          "nativeCodeBundleMode": "asmjs",
+          "polyfills": {
+            "asyncFunctions": true
+          },
+          "experimentalEraseModules": false,
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "inlineEnum": true,
+          "useBuiltinServer": false,
+          "md5CacheOptions": {
+            "excludes": [],
+            "includes": [],
+            "replaceOnly": [],
+            "handleTemplateMd5Link": true
+          },
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": false,
+          "bundleCommonChunk": false,
+          "packAutoAtlas": true,
+          "startScene": "fd851fae-eb06-46bb-a951-d55c35e2e48f",
+          "outputName": "web-mobile",
+          "taskName": "web-mobile",
+          "scenes": [
+            {
+              "url": "db://assets/Scene/GameCamNghieng.scene",
+              "uuid": "fd851fae-eb06-46bb-a951-d55c35e2e48f"
+            }
+          ],
+          "wasmCompressionMode": false,
+          "binGroupConfig": {
+            "threshold": 16,
+            "enable": false
+          },
+          "packages": {},
+          "__version__": "1.3.9",
+          "logDest": "project://temp/builder/log/web-mobile4-29-2026 17-06.log"
+        },
+        "time": "4-29-2026 17:06:41",
+        "dirty": false
+      },
+      "1777457336778": {
+        "type": "build",
+        "id": "1777457336778",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "4-29-2026 17:09:41 build success in 45 s!",
+        "detailMessage": "[TinyPNG] Found 28 images to compress. Please wait...\r",
+        "options": {
+          "name": "CarRace_PA_Neon_TokyoDrift_CamThang_EndCard",
+          "server": "",
+          "engineModulesConfigKey": "defaultConfig",
+          "platform": "web-mobile",
+          "buildPath": "project://build",
+          "debug": false,
+          "buildMode": "normal",
+          "mangleProperties": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "overwriteProjectSettings": {
+            "includeModules": {
+              "gfx-webgl2": "on",
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting"
+            },
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            }
+          },
+          "nativeCodeBundleMode": "asmjs",
+          "polyfills": {
+            "asyncFunctions": true
+          },
+          "experimentalEraseModules": false,
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "inlineEnum": true,
+          "useBuiltinServer": false,
+          "md5CacheOptions": {
+            "excludes": [],
+            "includes": [],
+            "replaceOnly": [],
+            "handleTemplateMd5Link": true
+          },
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": false,
+          "bundleCommonChunk": false,
+          "packAutoAtlas": true,
+          "startScene": "0c51ed2e-1adf-4948-80ca-a2292c5f7a73",
+          "outputName": "web-mobile-001",
+          "taskName": "web-mobile-001",
+          "scenes": [
+            {
+              "url": "db://assets/Scene/GameCamThang.scene",
+              "uuid": "0c51ed2e-1adf-4948-80ca-a2292c5f7a73"
+            }
+          ],
+          "wasmCompressionMode": false,
+          "binGroupConfig": {
+            "threshold": 16,
+            "enable": false
+          },
+          "packages": {},
+          "__version__": "1.3.9",
+          "logDest": "project://temp/builder/log/web-mobile4-29-2026 17-08.log"
+        },
+        "time": "4-29-2026 17:08:56",
+        "dirty": false
+      },
+      "1777457659998": {
+        "type": "build",
+        "id": "1777457659998",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "4-29-2026 17:15:01 build success in 41 s!",
+        "detailMessage": "[TinyPNG] Found 28 images to compress. Please wait...\r",
+        "options": {
+          "name": "CarRace_PA_Neon_BGMusic_CamThang_EndCard",
+          "server": "",
+          "engineModulesConfigKey": "defaultConfig",
+          "platform": "web-mobile",
+          "buildPath": "project://build",
+          "debug": false,
+          "buildMode": "normal",
+          "mangleProperties": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "overwriteProjectSettings": {
+            "includeModules": {
+              "gfx-webgl2": "on",
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting"
+            },
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            }
+          },
+          "nativeCodeBundleMode": "asmjs",
+          "polyfills": {
+            "asyncFunctions": true
+          },
+          "experimentalEraseModules": false,
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "inlineEnum": true,
+          "useBuiltinServer": false,
+          "md5CacheOptions": {
+            "excludes": [],
+            "includes": [],
+            "replaceOnly": [],
+            "handleTemplateMd5Link": true
+          },
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": false,
+          "bundleCommonChunk": false,
+          "packAutoAtlas": true,
+          "startScene": "0c51ed2e-1adf-4948-80ca-a2292c5f7a73",
+          "outputName": "web-mobile-002",
+          "taskName": "web-mobile-002",
+          "scenes": [
+            {
+              "url": "db://assets/Scene/GameCamThang.scene",
+              "uuid": "0c51ed2e-1adf-4948-80ca-a2292c5f7a73"
+            }
+          ],
+          "wasmCompressionMode": false,
+          "binGroupConfig": {
+            "threshold": 16,
+            "enable": false
+          },
+          "packages": {},
+          "__version__": "1.3.9",
+          "logDest": "project://temp/builder/log/web-mobile4-29-2026 17-14.log"
+        },
+        "time": "4-29-2026 17:14:19",
+        "dirty": false
+      },
+      "1777457769394": {
+        "type": "build",
+        "id": "1777457769394",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "4-29-2026 17:17:01 build success in 52 s!",
+        "detailMessage": "[TinyPNG] Found 28 images to compress. Please wait...\r",
+        "options": {
+          "name": "CarRace_PA_Neon_BGMusic_CamNghieng_EndCard",
+          "server": "",
+          "engineModulesConfigKey": "defaultConfig",
+          "platform": "web-mobile",
+          "buildPath": "project://build",
+          "debug": false,
+          "buildMode": "normal",
+          "mangleProperties": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "overwriteProjectSettings": {
+            "includeModules": {
+              "gfx-webgl2": "on",
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting"
+            },
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            }
+          },
+          "nativeCodeBundleMode": "asmjs",
+          "polyfills": {
+            "asyncFunctions": true
+          },
+          "experimentalEraseModules": false,
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "inlineEnum": true,
+          "useBuiltinServer": false,
+          "md5CacheOptions": {
+            "excludes": [],
+            "includes": [],
+            "replaceOnly": [],
+            "handleTemplateMd5Link": true
+          },
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": false,
+          "bundleCommonChunk": false,
+          "packAutoAtlas": true,
+          "startScene": "fd851fae-eb06-46bb-a951-d55c35e2e48f",
+          "outputName": "web-mobile-003",
+          "taskName": "web-mobile-003",
+          "scenes": [
+            {
+              "url": "db://assets/Scene/GameCamNghieng.scene",
+              "uuid": "fd851fae-eb06-46bb-a951-d55c35e2e48f"
+            }
+          ],
+          "wasmCompressionMode": false,
+          "binGroupConfig": {
+            "threshold": 16,
+            "enable": false
+          },
+          "packages": {},
+          "__version__": "1.3.9",
+          "logDest": "project://temp/builder/log/web-mobile4-29-2026 17-16.log"
+        },
+        "time": "4-29-2026 17:16:09",
+        "dirty": false
+      }
+    }
+  }
+}
